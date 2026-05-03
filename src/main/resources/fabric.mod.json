@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "sic",
+  "version": "${version}",
+  "name": "SIC — Sound Identity for CobbleGames",
+  "description": "API de música para CobbleGames. Registra los SoundEvents durante la inicialización del mod para que el registro no esté congelado. Requerido en cliente para reproducir música; cargado en servidor para validar dependencias.",
+  "authors": ["CobbleGames Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.sic.SicModInit"
+    ],
+    "client": [
+      "com.sic.SicMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
